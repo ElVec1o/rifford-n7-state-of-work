@@ -1,0 +1,25 @@
+cluster	chunks	modules	stmt_sha16	cluster_src_sha	axioms	status
+k000	15884	172	11a0a295a9580dd9	2224fac1a024af7c415d346e2b107ae8933484e9452fcd00cef8eef86eda140d	[propext, Classical.choice, Quot.sound]	PASS
+k002	19188	198	0de9261227d5a392	fd5ff6e919c7dcaa6a8f60fe7571a1e0fa81927deeb16f06d7c24cef88d02e68	[propext, Classical.choice, Quot.sound]	PASS
+k011	17926	185	163a179acf9f89f0	1b7aba73e82659c5eecde82913ca245365fb68ff5fffea594a6cf758230ecdab	[propext, Classical.choice, Quot.sound]	PASS
+k013	20273	208	24f42fa0c5d17f4a	37389adb5d93700673528ac4edc15246a9b79795ce473636d1302ea806ab1e42	[propext, Classical.choice, Quot.sound]	PASS
+k014	18820	194	3b87c4b8c769ed97	51fa5103768f635b15faf72f891e8ba64ea029448a2066e35d22d2effd910636	[propext, Classical.choice, Quot.sound]	PASS
+k018	18419	190	566049683fb902b4	fede58916a5c63ad8a833acd74aa8cae508cd825f49abf36dbca8879f4cbe202	[propext, Classical.choice, Quot.sound]	PASS
+k021	7265	78	ab7956bf61741807	de84a0c12c6ac8a91762dca30e5f49da7485558cd2b71932cdf879b9772361b1	[propext, Classical.choice, Quot.sound]	PASS
+k024	21591	223	7335b9197de0a260	ff01e9babef484698ba3b1ca10a47aaedacc990ee3cb2f18373f2990f53b45b9	[propext, Classical.choice, Quot.sound]	PASS
+k025	14753	153	49b31fba56fe97f6	b056cb8daf513275f8e20d5f3a75e2160c4ad7f8bb7ad819ec5d73f4977a550a	[propext, Classical.choice, Quot.sound]	PASS
+k029	8526	91	1f342dc48c42c875	592c5e9336aa2a239e2798549989d98446dc48ce55f26959f37d7e043fb39def	[propext, Classical.choice, Quot.sound]	PASS
+k033	21377	220	278430c37ebd9d94	52b6b7184d5dcdea8ae21c2ebd356bde4f824ef8c1f5ee2baee3cc0e2ff5eb56	[propext, Classical.choice, Quot.sound]	PASS
+k036	15517	161	ff1f2b8c504d242d	40aa0b54271296c897820774287fa7d46cfd809cb2e3c6294e1ecfb6da52ee9f	[propext, Classical.choice, Quot.sound]	PASS
+k037	16497	175	38ea8c4c12338a41	69040e95e87b2078157182738d41d8bc1d6880a071fb5c0e0e19ae6c329d6704	[propext, Classical.choice, Quot.sound]	PASS
+k042	19706	203	de0ddd2b7db957b6	95602e94447a485f323ff8a8b225a3f022486f516d85d9ed08218677edc82b88	[propext, Classical.choice, Quot.sound]	PASS
+k047	20774	217	8cf56f25b5792f7c	356fbb448d8f72689eaddc61fe0cf26032b798dd9cc602a6326c0438b8f7856f	[propext, Classical.choice, Quot.sound]	PASS
+k048	16535	172	a9c725d6e768a463	c29d30c495f36b314df7dd6ff9da3a41e1e18938729ba65705f04d02a6e11e5c	[propext, Classical.choice, Quot.sound]	PASS
+k059	21078	217	d21562bd040166f5	7af756161d628af119935b63f4839723a614a8370121bfb5e965a9e89bf9f281	[propext, Classical.choice, Quot.sound]	PASS
+k065	19265	199	cadb6c9971d19484	be47557bfaeb4e61562027fac1c88e557cb18d7920efde8ac4270c7c82511868	[propext, Classical.choice, Quot.sound]	PASS
+k070	19907	204	9593188a757d0b76	7ffc91b192ef856b6381e854d29737b83cba8e633e2e7c896b70e7939fbece8d	[propext, Classical.choice, Quot.sound]	PASS
+k072	20086	206	da55576fa42b1717	3f1d7304d39faff650127b82610015f42495b6384cbf34a6bba74faef85d7945	[propext, Classical.choice, Quot.sound]	PASS
+k075	16367	171	23db31e3bd061398	d6448c91690b176a50dca89266298009d84a3954aa124c6e09d286a51a2712c5	[propext, Classical.choice, Quot.sound]	PASS
+k079	16985	175	52f920d540c95eb5	a29205e7bcbc52b1418a5c78896112ba470b7acaa62a0d856e8be904440de268	[propext, Classical.choice, Quot.sound]	PASS
+k083	14573	151	b579f31410eefa63	856859452be7f8024e4ed8dc2e2d64a6c02a9be23b0a4e097233a46659971743	[propext, Classical.choice, Quot.sound]	PASS
+k086	19410	200	4f0d71695f6b72d2	f8561c04258f2ee1e8252b99472d716a8f33de2b4544cff5946bc4b4ea26bf7a	[propext, Classical.choice, Quot.sound]	PASS

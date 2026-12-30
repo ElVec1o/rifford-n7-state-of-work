@@ -1,0 +1,2 @@
+line	pattern	nodes	mode	seed_sha16	modules	total_wall_s	lean_wall_s	peak_anon_gb	peak_hwm_gb	theorem	stmt_sha16	axioms	status
+538	4:0,5:1,6:-2	249237	regen	055a20a842160893	2	42	26	0.68	7.91	Delta5.K6.Fast3.stL_line538	70ee8865b7517a1e	[propext, Classical.choice, Quot.sound]	PASS

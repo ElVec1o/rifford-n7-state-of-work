@@ -1,0 +1,14 @@
+{
+  "title": "Rifford's covering problem: state of work on N_d = 2, N_7 finite in Lean, and the conditional N_7 = 2 chain",
+  "upload_type": "software",
+  "creators": [{"name": "Bonfioli, Vico"}],
+  "license": "cc-by-4.0",
+  "version": "0.1.0",
+  "description": "Progress record on Rifford's covering form of the lonely runner problem. N_7 = 2 is not proved; the Lean theorem N7_of_hyps_L22 is conditional on named hypotheses, whose status is tabulated. Lean sources for N_d >= 2 (13 <= d <= 30) and N_7 finite are included. AI-assisted (Anthropic Claude models), not peer reviewed.",
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.24966639", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25022471", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.25103754", "relation": "isSupplementTo", "scheme": "doi"},
+    {"identifier": "arXiv:2111.13688", "relation": "isSupplementTo", "scheme": "arxiv"}
+  ]
+}

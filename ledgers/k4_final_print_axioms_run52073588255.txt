@@ -1,0 +1,2 @@
+'Delta5.N7K4.K4_final' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Delta5.WrittenT.N7_of_hyps_L22' depends on axioms: [propext, Classical.choice, Quot.sound]

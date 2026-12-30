@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this record, please cite it as below, and credit Rifford for the covering formulation and the original results."
+title: "Rifford's covering problem: state of work on N_d = 2, N_7 finite in Lean, and the conditional N_7 = 2 chain"
+authors:
+  - family-names: Bonfioli
+    given-names: Vico
+license: CC-BY-4.0
+version: 0.1.0
+date-released: "2026-12-30"
+repository-code: "https://github.com/ElVec1o/rifford-n7-state-of-work"
+abstract: >-
+  Progress record on Rifford's covering form of the lonely runner problem (N_d = 2 for d >= 4).
+  Contains Lean sources for N_d >= 2 for 13 <= d <= 30 and for N_7 finite (N_7 <= (9*72^7)^7), kernel-check
+  records for the case of at most four speeds >= 8 and for the statement-level pieces of N_7 = 2, and counts
+  of what remains. N_7 = 2 is NOT proved: the Lean theorem N7_of_hyps_L22 is conditional on named hypotheses.
+  AI-assisted, not peer reviewed.
+references:
+  - type: article
+    authors:
+      - family-names: Rifford
+        given-names: Ludovic
+    title: "On the time for a runner to get lonely"
+    notes: "arXiv:2111.13688"

@@ -1,0 +1,3 @@
+AXSWEEP LRSpectrumFull.Delta5.N7K4S.FinalS: 25 constants, offenders []
+AXSWEEP LRSpectrumFull.Delta5.Plan.All.Written.L22.ClosingL22: 1 constants, offenders []
+AXSWEEP TOTAL 26 constants, axioms reached [propext, Classical.choice, Quot.sound], offenders 0

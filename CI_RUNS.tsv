@@ -1,0 +1,18 @@
+run_id	workflow	conclusion	commit	what
+52019102428	n7-k4-regen	failure(final job only)	ddeff5a	K4 chunks: 12 jobs green, final job failed
+52073588255	n7-k4-regen	success	253dbf4	final job re-run from artifacts of 52019102428: K4_final and N7_of_hyps_L22 standard axioms
+52009224626	clean-rebuild	success	5b46681	n7-closing closure (115 of 297 modules)
+52123992506	replay-k5	success	ff3b4c0	K5 box 602/602 and PF 3929/3929, assemble
+52369612858	k5-link-glue	success	6df1864	hK5_of_lines, caseKs5_of_lines standard axioms (three earlier attempts failed on typing/axiom-string fixes: 52344769159, 52350734021, 52357211252)
+52125248505	replay-l26	success	ff3b4c0	67 leaf clusters
+52285319174	replay-l26	success	f49243b	24 non-leaf clusters (27 jobs)
+52395492595	l26-assemble	success	9c2cec6	St6_L26_of_clusters standard axioms (first try 52394648512 failed: generator bug)
+51895546811	replay-k6-p1	success	c8eefdf	P1 pieces
+51897249393	replay-k6-p1	success	c8eefdf	P1 pieces
+52371784372	replay-st5	success	-	49 class-c St5 lines, wave 0
+52371956614	replay-st5	success	-	49 class-c St5 lines, wave 1
+52372118911	replay-st5	success	-	49 class-c St5 lines, wave 2
+52114483481	s7-cert	success	8a6143a	exact certificate pieces for St6 S7 (264 items)
+52344409053	replay-st7r-pilot	success	6901bc9	St7R pilot only
+52515028358	replay-st7r-recipe	success	60a4768	recipe timing (27.4 ms per node base)
+many (see ledgers/p3_*)	replay-p3	31 success, 3 failure, 8 in progress at record time	60a4768	P3 tiles

@@ -1,0 +1,8 @@
+AXSWEEP LRSpectrumFull.Delta5.K5.Final.Slabs: 2 constants, offenders []
+AXSWEEP LRSpectrumFull.Delta5.K5.Final.Tiles16: 3 constants, offenders []
+AXSWEEP LRSpectrumFull.Delta5.K5.Final.Tiles32: 3 constants, offenders []
+AXSWEEP LRSpectrumFull.Delta5.K5.Final.PinsGlue: 3 constants, offenders []
+AXSWEEP LRSpectrumFull.Delta5.K5.Final.All: 2 constants, offenders []
+AXSWEEP LRSpectrumFull.Delta5.K5.Data.PF16Asm: 7 constants, offenders []
+AXSWEEP LRSpectrumFull.Delta5.K5.Data.PF32Asm: 11 constants, offenders []
+AXSWEEP TOTAL 31 constants, axioms reached [propext, Classical.choice, Quot.sound], offenders 0
